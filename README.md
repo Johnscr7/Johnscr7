@@ -13,7 +13,7 @@ LabDrop — secure lab file sharing for college students. Upload a file or folde
 
 ## Skills
 
-Python, Django, JavaScript, C++, HTML, CSS, Git and GitHub, Qt, FastAPI, Supabase
+Python, Django, JavaScript, C++, HTML, CSS, Git and GitHub, Qt
 
 ## Projects
 
