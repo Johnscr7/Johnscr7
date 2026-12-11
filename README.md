@@ -19,7 +19,7 @@ Python, Django, JavaScript, C++, HTML, CSS, Git and GitHub, Qt, FastAPI, Supabas
 
 - LabDrop — password-protected file sharing, 24-hour expiring links, malware hash check, QR codes. Live at johndhakal.com.np
 - Calculator with Hidden Secret Messaging — C++ and Qt calculator with a password-protected hidden messaging mode
-- News Studio — in-browser news post and reel image generator for @whyynepal (crop, accent colors, English/Nepali, PNG export)
+- News Studio — in-browser news post and reel image generator 
 - Personal Portfolio — my site, HTML and Tailwind
 - Forgotten History video studio — automated documentary pipeline (Remotion, FFmpeg, HyperFrames)
 
