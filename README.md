@@ -9,8 +9,7 @@ Open to internships and junior developer roles.
 LabDrop — secure lab file sharing for college students. Upload a file or folder, set a password, get a link and QR code that expires after 24 hours. FastAPI + Supabase + Vercel, $0.
 
 - Live: https://johndhakal.com.np
-- Repo: https://github.com/Johnscr7/ioe-student-toolkit
-
+  
 ## Skills
 
 Python, Django, JavaScript, C++, HTML, CSS, Git and GitHub, Qt
